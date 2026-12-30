@@ -1,0 +1,7 @@
+.env
+gcp-key.json
+__pycache__/
+*.pyc
+.venv/
+mlflow.db
+mlruns/
